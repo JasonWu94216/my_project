@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(C:\\Users\\user\\Desktop\\claude-practice\\*)",
+      "Write(C:\\Users\\user\\Desktop\\claude-practice\\*)",
+      "Edit(C:\\Users\\user\\Desktop\\claude-practice\\*)",
+      "Bash(python3)",
+      "Bash(python3 *)",
+      "Bash(python)",
+      "Bash(python *)"
+    ],
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(Invoke-WebRequest *)",
+      "Bash(Invoke-RestMethod *)",
+      "Write(C:\\Users\\user\\Documents\\*)",
+      "Edit(C:\\Users\\user\\Documents\\*)",
+      "Write(C:\\Users\\user\\AppData\\*)",
+      "Edit(C:\\Users\\user\\AppData\\*)",
+      "Write(C:\\Windows\\*)",
+      "Edit(C:\\Windows\\*)"
+    ]
+  }
+}
