@@ -35,3 +35,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Microsoft Word（報告編輯）
 - Excel（資料整理）
 - PowerPoint（簡報製作）
+
+## 功能說明
+
+這個專案用於練習 Git 版本控制的基本操作，包含：
+
+- 初始化 Git 倉庫
+- 設定使用者資訊
+- 使用 git add 加入暫存區
+- 使用 git commit 記錄版本
+- 使用 git status 和 git diff 查看狀態與修改
